@@ -3,7 +3,8 @@
 </div>
 <h3 align="center">The Hardware and Software Logic Framework</h3>
 <br>
-<div><h6><a href="NEWS.md">🔥 NEWS 🔥</a> | <a href="STORY.md">Story of WebPi</a></h6></div>
+<h2 align="center">RaspinoCore (formerly WebPi) is still in the testing phase <br>and will be released under a new name once this phase is complete.</h2>  
+<br><br>
 
 ---
 
